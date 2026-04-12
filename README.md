@@ -63,6 +63,8 @@ Looking for AI growth, product strategy, or automation consulting?
 - [Continue](https://github.com/continuedev/continue) - Open source AI coding assistant.
 - [Aider](https://github.com/Aider-AI/aider) - Pair programming with LLMs in your git repo.
 - [OpenRouter](https://openrouter.ai) - Access many LLMs for workflow experiments and products.
+- [toprank](https://github.com/nowork-studio/toprank) - Open-source Claude Code plugin for SEO & Google Ads. Meta tags, schema markup, keyword bids, and CMS content pushes.
+
 
 ## Learning Resources
 

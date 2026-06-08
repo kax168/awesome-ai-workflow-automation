@@ -47,6 +47,7 @@ Looking for AI growth, product strategy, or automation consulting?
 - [Smithery](https://smithery.ai) - Discover and manage MCP servers.
 - [MCP.so](https://mcp.so) - MCP server discovery platform.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Open agent platform with tools, browser control, memory, and automation.
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for Solana AI agent wallets with x402 micropayment verification. Zero-install MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 ## Workflow Automation Platforms
 

@@ -47,6 +47,7 @@ Looking for AI growth, product strategy, or automation consulting?
 - [Smithery](https://smithery.ai) - Discover and manage MCP servers.
 - [MCP.so](https://mcp.so) - MCP server discovery platform.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Open agent platform with tools, browser control, memory, and automation.
+- [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
 
 ## Workflow Automation Platforms
 

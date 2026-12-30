@@ -71,6 +71,7 @@ Looking for AI growth, product strategy, or automation consulting?
 - [OpenAI Agents Guide](https://platform.openai.com/docs/guides/agents) - Building agentic systems with tools.
 - [n8n AI Overview](https://n8n.io/ai) - Automation patterns for AI workflows.
 - [OpenClaw Docs](https://docs.openclaw.ai) - Agents, memory, browser tools, and automation.
+- [Compare two recorded n8n missions](https://github.com/neomundi-io/n8n-nodes-neomundi/blob/f6fb7e6b9d3621b271d114a2583435dce0dba342/examples/02_mission_passes.json) - Import a fixed-input example and identify which agent step reported a different token count.
 
 ## Use Cases
 
